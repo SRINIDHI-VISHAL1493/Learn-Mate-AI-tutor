@@ -132,3 +132,11 @@ Open `http://localhost:5173/` in your browser.
 ## Pitch Deck
 
 - [LearnMate_AI_Pitch_Deck.pptx](./LearnMate_AI_Pitch_Deck.pptx) — 6-slide presentation covering the problem, solution, architecture, misconception loop, Proof of Learning, and live demo flow.
+
+---
+
+## Contributors
+
+- **Naren S K** — [GitHub (@NarenSK)](https://github.com/NarenSK)
+- **Srinidhi Vishal Chejarla** — [GitHub (@SRINIDHI-VISHAL1493)](https://github.com/SRINIDHI-VISHAL1493)
+
