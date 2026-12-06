@@ -1,4 +1,5 @@
 .DS_Store
+~$*
 backend/.env
 backend/venv/
 backend/__pycache__/
